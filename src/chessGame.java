@@ -17,8 +17,8 @@ public class chessGame{
    public chessGame(){ // default
       timeControl = 30;
       result = "ongoing";
-      white = "Clark"; //new Player("Clark", 1200, 25);
-      black = "Bruce"; //new Player("Bruce", 1500, 30);
+      white = new Player("Clark", 1200);
+      black = new Player("Bruce", 1500);
       movesPlayed = 0;
       goodGame = true;
       whiteTime = timeControl;
@@ -29,8 +29,8 @@ public class chessGame{
    
    public chessGame(double timeControl, // all instance constructor
                     String result,
-                    String white,
-                    String black, // input age elo instead
+                    Player white,
+                    Player black, // input age elo instead
                     int movesPlayed,
                     boolean goodGame,
                     double whiteTime,
@@ -51,8 +51,8 @@ public class chessGame{
    }
    
    public chessGame(double timeControl, // partial instance constructor (new game)
-                    String white,
-                    String black){ // input age elo instead
+                    Player white,
+                    Player black){ // input age elo instead
                     
       this.timeControl = timeControl;
       this.result = "ongoing";
