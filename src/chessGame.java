@@ -159,13 +159,19 @@ public class chessGame{
    }
    
    public void setBlack(Player black){
+   /*
       this.black.setName(black.getName());
       this.black.setElo(black.getElo());
+      */
+      this.black = new black(black.getName(), black.getElo());
    }
    
    public void setWhite(Player white){
+      /*
       this.white.setName(white.getName());
       this.white.setElo(white.getElo());
+      */
+      this.white = new white(white.getName(), white.getElo());
    }   
    public void setBlackTime(double blackTime){
       this.blackTime = blackTime;
