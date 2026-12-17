@@ -13,10 +13,12 @@ public class chessGameTester{
       newGame.setMovesPlayed(specificGame.getMovesPlayed());
       newGame.setGoodGame(specificGame.getGoodGame());
       newGame.setWhiteTime(specificGame.getWhiteTime());
+      newGame.setBlackTime(specificGame.getBlackTime());
       newGame.setOpeningPlayed(specificGame.getOpeningPlayed());
       newGame.setCurrentPhase(specificGame.getCurrentPhase());
       
       System.out.println(newGame);
       System.out.print("Games Created: " + chessGame.getNumGames());
+      
    }
 }
