@@ -163,7 +163,8 @@ public class chessGame{
       //this.black.setName(black.getName());
       //this.black.setElo(black.getElo());
       
-      this.black = new Player(black.getName(), black.getElo());
+      // you know this is now referring to other object right?
+      this.black = black;
    }
    
    public void setWhite(Player white){
