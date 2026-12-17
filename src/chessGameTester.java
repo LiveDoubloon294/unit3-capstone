@@ -8,8 +8,8 @@ public class chessGameTester{
       newGame.setName(specificGame.getName());
       newGame.setTimeControl(specificGame.getTimeControl());
       newGame.setResult(specificGame.getResult());
-      newGame.setBlack(specificGame.getBlack());
-      newGame.setWhite(specificGame.getWhite());
+      newGame.setBlack(specificGame.getBlack().getName(), specificGame.getBlack().getElo());
+      newGame.setWhite(specificGame.getWhite().getName(), specificGame.getWhite().getElo());
 
       newGame.setMovesPlayed(specificGame.getMovesPlayed());
       newGame.setGoodGame(specificGame.getGoodGame());

@@ -157,22 +157,31 @@ public class chessGame{
    public void setGoodGame(boolean goodGame){
       this.goodGame = goodGame;
    }
-   
-   public void setBlack(Player black){
    /*
-      this.black.setName(black.getName());
-      this.black.setElo(black.getElo());
-      */
+   public void setBlack(Player black){
+   
+      //this.black.setName(black.getName());
+      //this.black.setElo(black.getElo());
+      
       this.black = new Player(black.getName(), black.getElo());
    }
    
    public void setWhite(Player white){
-      /*
-      this.white.setName(white.getName());
-      this.white.setElo(white.getElo());
-      */
+      
+      //this.white.setName(white.getName());
+      //this.white.setElo(white.getElo());
+      
       this.white = new Player(white.getName(), white.getElo());
    }   
+   */
+   public void setBlack(String name, int elo){
+      this.black = new Player(name, elo);
+   }
+   
+   public void setWhite(String name, int elo){
+      this.white = new Player(name, elo);
+   }
+   
    public void setBlackTime(double blackTime){
       this.blackTime = blackTime;
    }
