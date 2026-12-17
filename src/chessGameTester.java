@@ -9,6 +9,7 @@ public class chessGameTester{
       newGame.setTimeControl(specificGame.getTimeControl());
       newGame.setResult(specificGame.getResult());
       newGame.setBlack(specificGame.getBlack());
+      
       newGame.setWhite(specificGame.getWhite());
 
       newGame.setMovesPlayed(specificGame.getMovesPlayed());

@@ -171,7 +171,7 @@ public class chessGame{
       //this.white.setName(white.getName());
       //this.white.setElo(white.getElo());
       
-      this.white = new Player(white.getName(), white.getElo());
+      this.white = white;
    }   
    
    /*
