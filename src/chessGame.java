@@ -157,7 +157,7 @@ public class chessGame{
    public void setGoodGame(boolean goodGame){
       this.goodGame = goodGame;
    }
-   /*
+   
    public void setBlack(Player black){
    
       //this.black.setName(black.getName());
@@ -173,7 +173,8 @@ public class chessGame{
       
       this.white = new Player(white.getName(), white.getElo());
    }   
-   */
+   
+   /*
    public void setBlack(String name, int elo){
       this.black = new Player(name, elo);
    }
@@ -181,7 +182,7 @@ public class chessGame{
    public void setWhite(String name, int elo){
       this.white = new Player(name, elo);
    }
-   
+   */
    public void setBlackTime(double blackTime){
       this.blackTime = blackTime;
    }
