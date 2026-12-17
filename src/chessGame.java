@@ -2,10 +2,11 @@ public class chessGame{
    // instance variables
    // has a
    // name, date, time control, result, whitePlayerName, blackPlayerName, movesPlayed, goodGame?, whitePlayerTime, blackPlayerTime, openingPlayed, currentPhase
+   private String name;
    private double timeControl; // minutes
    private String result;
-   private String white; // make object
-   private String black; // make object
+   private Player white; // make object
+   private Player black; // make object
    private int movesPlayed;
    private boolean goodGame;
    private double whiteTime;
@@ -13,8 +14,11 @@ public class chessGame{
    private String openingPlayed;
    private String currentPhase; // opening, middlegame, endgame
    
+   private static int numGames = 0;
+   
    // constructors
    public chessGame(){ // default
+      name = "Clark - Bruce";
       timeControl = 30;
       result = "ongoing";
       white = new Player("Clark", 1200);
@@ -25,22 +29,25 @@ public class chessGame{
       blackTime = timeControl;
       openingPlayed = "none";
       currentPhase = "opening";
+      numGames++;
    }
    
-   public chessGame(double timeControl, // all instance constructor
+   public chessGame(String name, // all instance constructor
+                    double timeControl, 
                     String result,
                     Player white,
-                    Player black, // input age elo instead
+                    Player black,
                     int movesPlayed,
                     boolean goodGame,
                     double whiteTime,
                     double blackTime,
                     String openingPlayed,
                     String currentPhase){
-                    
+      
+      this.name = name;
       this.timeControl = timeControl;
       this.result = result;
-      this.white = white; //change
+      this.white = white;
       this.black = black;
       this.movesPlayed = movesPlayed;
       this.goodGame = goodGame;
@@ -48,15 +55,17 @@ public class chessGame{
       this.blackTime = blackTime;
       this.openingPlayed = openingPlayed;
       this.currentPhase = currentPhase;
+      numGames++;
    }
    
-   public chessGame(double timeControl, // partial instance constructor (new game)
+   public chessGame(String name, // partial instance constructor (new game)
+                    double timeControl,
                     Player white,
-                    Player black){ // input age elo instead
-                    
+                    Player black){
+      this.name = name;
       this.timeControl = timeControl;
       this.result = "ongoing";
-      this.white = white; //change
+      this.white = white;
       this.black = black;
       this.movesPlayed = 0;
       this.goodGame = true;
@@ -64,6 +73,7 @@ public class chessGame{
       this.blackTime = this.timeControl;
       this.openingPlayed = "none";
       this.currentPhase = "opening";
+      numGames++;
    }
    
    
@@ -78,6 +88,10 @@ public class chessGame{
    // object player {String name, int elo, int age...}
    
    // getters
+   
+   public String getName(){
+      return name;
+   }
    
    public double getTimeControl(){
       return timeControl;
@@ -99,6 +113,10 @@ public class chessGame{
       return movesPlayed;
    }
    
+   public boolean getGoodGame(){
+      return goodGame;
+   }
+   
    public double getWhiteTime(){
       return whiteTime;
    }
@@ -115,7 +133,14 @@ public class chessGame{
       return currentPhase;
    }
    
+   public static int getNumGames(){
+      return numGames;
+   }
    // setters
+   
+   public void setName(String name){
+      this.name = name;
+   }
    
    public void setTimeControl(double timeControl){
       this.timeControl = timeControl; 
@@ -129,6 +154,19 @@ public class chessGame{
       this.movesPlayed = movesPlayed;
    }
    
+   public void setGoodGame(boolean goodGame){
+      this.goodGame = goodGame;
+   }
+   
+   public void setBlack(Player black){
+      this.black.setName(black.getName());
+      this.black.setElo(black.getElo());
+   }
+   
+   public void setWhite(Player white){
+      this.white.setName(white.getName());
+      this.white.setElo(white.getElo());
+   }   
    public void setBlackTime(double blackTime){
       this.blackTime = blackTime;
    }
