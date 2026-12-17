@@ -12,8 +12,9 @@ public class chessGameTester{
       newGame.setBlack(specificGame.getBlack());
       newGame.setMovesPlayed(specificGame.getMovesPlayed());
       newGame.setGoodGame(specificGame.getGoodGame());
-      newGame.setWhiteTime(specificGame.getWhiteTime());
       newGame.setBlackTime(specificGame.getBlackTime());
+      newGame.setWhiteTime(specificGame.getWhiteTime());
+
       newGame.setOpeningPlayed(specificGame.getOpeningPlayed());
       newGame.setCurrentPhase(specificGame.getCurrentPhase());
       
