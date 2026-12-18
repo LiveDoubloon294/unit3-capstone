@@ -17,4 +17,4 @@ this is so that you can create a game very quickly, with basic inputs.
 **How do you ensure the creation counter increases exactly once per object?**
 In each constructor, I increase the counter by 1, since a object only runs through a single constructor only once 
 **What does your tester demonstrate?**
-My tester demonstrates my setter and getter methods, toString, and creation counter of my class and subclass!0000000022
+My tester demonstrates my setter and getter methods, toString, and creation counter of my class and subclass
